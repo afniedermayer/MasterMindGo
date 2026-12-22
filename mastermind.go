@@ -83,7 +83,7 @@ func Index(answer Answer) int {
 	return (Npegs+1)*answer.blacks + answer.whites
 }
 
-func (fl FrequencyList) Incr(answer Answer) {
+func (fl *FrequencyList) Incr(answer Answer) {
 	fl[Index(answer)] += 1
 }
 
